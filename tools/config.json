@@ -1,0 +1,33 @@
+{
+ "n": 6061,
+ "name": "Urban Water & Floods Planner",
+ "function": "Registry of known flood-prone spots",
+ "palette": "#38bdf8",
+ "layout": "gauge",
+ "port": 60610,
+ "defaults": [
+  36.0,
+  12.0,
+  3.0,
+  8.0
+ ],
+ "result": [
+  24.0,
+  3.0,
+  36.0,
+  33.33
+ ],
+ "inputs": [
+  "Known flood-prone spots to register",
+  "Already registered with photos",
+  "Spots checked per week",
+  "Weeks before rainy season"
+ ],
+ "outputs": [
+  "Spots still to register",
+  "Needed per week",
+  "Projected registered spots",
+  "Registry progress (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 18 C60 18 34 52 34 72 a26 26 0 0 0 52 0 C86 52 60 18 60 18Z\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"6\"/><path d=\"M46 74 q7-7 14 0 q7 7 14 0\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M24 106 h72\" stroke=\"#38bdf8\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
